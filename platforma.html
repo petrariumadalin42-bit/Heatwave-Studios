@@ -1,1 +1,73 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Platforma Mea de Jocuri</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f1219;
+      color: #eef2f7;
+      padding: 32px 20px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .sub { margin: 0 0 24px; color: #9aa6b8; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #181d29;
+      border: 1px solid #283044;
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 19px; }
+    .card p { margin: 0; color: #b4bfd0; font-size: 14px; }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #ff6b2b;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Platforma Mea de Jocuri</h1>
+    <p class="sub">Alege un joc și joacă direct în browser.</p>
+
+    <main class="grid">
+      <article class="card">
+        <div>
+          <h2>WedgeFlare Survival</h2>
+          <p>Evită flăcările și înfruntă boss-ul la fiecare minut.</p>
+        </div>
+        <a class="btn" href="./index.html">Joacă</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Jocul meu</h2>
+          <p>Descrierea jocului făcut de mine.</p>
+        </div>
+        <a class="btn" href="./jocul-meu.html">Joacă</a>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
 
